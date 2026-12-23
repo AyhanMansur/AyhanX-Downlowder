@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>🧩👾AyhanX-Downloader</title>
+    <meta
+      name="description"
+      content="Check a media link and download files you own or have permission to save."
+    />
+    <meta property="og:title" content="AyhanX-Downloader" />
+    <meta
+      property="og:description"
+      content="Download media you own or have permission to save."
+    />
+    <meta name="theme-color" content="#0b0b0f" />
+    <link rel="icon" href="assets/icons/logo.svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="/assets/icons/logo.svg" type="image/x-icon">
+  </head>
+  <body>
+    <header class="bar wrap">
+      <a class="brand" href="#top"
+        ><img
+          src="assets/icons/logo.svg"
+          alt=""
+          width="32"
+          height="32"
+        />AyhanX-Downloader</a
+      >
+      <details class="menu">
+        <summary><i data-lucide="menu" aria-hidden="true"></i>Menu</summary>
+        <nav>
+          <a href="#how">How it works</a>
+          <label
+            >Theme<select id="theme">
+              <option value="dark">Dark</option>
+              <option value="light">Light</option>
+              <option value="system">System</option>
+            </select></label
+          >
+        </nav>
+      </details>
+    </header>
+    <main id="top" class="wrap">
+      <section class="hero">
+        <h1 class="ascii-title" aria-label="AyhanX Downloader"><pre>   ░███               ░██                              ░██    ░██         ░███████                                           ░██                              ░██
+  ░██░██              ░██                               ░██  ░██          ░██   ░██                                          ░██                              ░██                     
+ ░██  ░██  ░██    ░██ ░████████   ░██████   ░████████    ░██░██           ░██    ░██  ░███████  ░██    ░██    ░██ ░████████  ░██  ░███████   ░██████    ░████████  ░███████  ░██░████ 
+░█████████ ░██    ░██ ░██    ░██       ░██  ░██    ░██    ░███    ░██████ ░██    ░██ ░██    ░██ ░██    ░██    ░██ ░██    ░██ ░██ ░██    ░██       ░██  ░██    ░██ ░██    ░██ ░███     
+░██    ░██ ░██    ░██ ░██    ░██  ░███████  ░██    ░██   ░██░██           ░██    ░██ ░██    ░██  ░██  ░████  ░██  ░██    ░██ ░██ ░██    ░██  ░███████  ░██    ░██ ░█████████ ░██      
+░██    ░██ ░██   ░███ ░██    ░██ ░██   ░██  ░██    ░██  ░██  ░██          ░██   ░██  ░██    ░██   ░██░██ ░██░██   ░██    ░██ ░██ ░██    ░██ ░██   ░██  ░██   ░███ ░██        ░██      
+░██    ░██  ░█████░██ ░██    ░██  ░█████░██ ░██    ░██ ░██    ░██         ░███████    ░███████     ░███   ░███    ░██    ░██ ░██  ░███████   ░█████░██  ░█████░██  ░███████  ░██      
+                  ░██                                                                                                                                                                 
+            ░███████                                                                                                                                                                  
+                                                                                                                                                                                      </pre></h1>
+        <p class="lead">
+          No sign-up, no ads. Save media you own or have permission to keep.
+        </p>
+        <form id="form" novalidate>
+          <div class="field">
+            <i data-lucide="link" aria-hidden="true"></i
+            ><input
+              id="url"
+              type="url"
+              placeholder="Paste a media link"
+              aria-label="Media link"
+              autocomplete="off"
+            />
+            <button type="button" id="clear" aria-label="Clear link">✕</button
+            ><button type="button" id="paste" title="Paste from clipboard">
+              Ctrl+V</button
+            ><button class="primary" id="go">→ Fetch</button>
+          </div>
+          <p id="detected" aria-live="polite">
+            Direct media links download here. You can also drag a link onto this
+            page.
+          </p>
+          <div id="status" role="status" hidden></div>
+          <progress id="progress" max="100" hidden></progress>
+        </form>
+        <ol class="how" id="how">
+          <li><b>Copy the link</b>from the Share button or the address bar</li>
+          <li><b>Press Ctrl+V here</b>or drag the link onto the page</li>
+          <li><b>Press Fetch</b>to download, or see the official route</li>
+        </ol>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.453.0/dist/umd/lucide.min.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+
