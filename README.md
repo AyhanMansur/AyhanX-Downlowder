@@ -1,4 +1,5 @@
  <div align="center">
+<img width="1919" height="1079" alt="Screenshot 2026-12-24 001754" src="https://github.com/user-attachments/assets/7d964956-b4eb-4ae7-83b7-a01d88c2f66a" />
 
 <a href="https://downlowder.ayhandevlopper.kdns.fr/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=24C6DC&center=true&vCenter=true&width=640&lines=AyhanX-Downloader;Paste+%E2%80%A2+Fetch+%E2%80%A2+Download;Simple+media+link+tool;No+sign-up.+No+ads." alt="Typing animation"/>
